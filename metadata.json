@@ -1,0 +1,7 @@
+{
+  "name": "Eco-AI Tutor",
+  "description": "An AI-powered virtual tutor that provides personalized learning about eco-awareness, sustainability practices, and green technologies, while recommending real-life actions users can take to reduce their carbon footprint.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

@@ -1,0 +1,52 @@
+import React from 'react';
+
+// Step Icons
+export const CarIcon: React.FC = () => (
+    <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path strokeLinecap="round" strokeLinejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+);
+export const BulbIcon: React.FC = () => (
+    <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" /></svg>
+);
+export const LeafDietIcon: React.FC = () => (
+    <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v.01M12 12v.01M12 12v-1m0-1c-.621 0-1.19.24-1.599.641M9 12a3 3 0 11-6 0 3 3 0 016 0zm12 0a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+);
+export const TrashIcon: React.FC = () => (
+    <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" /></svg>
+);
+
+// General Icons
+export const PlaneIcon: React.FC = () => (
+    <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" /></svg>
+);
+export const BusIcon: React.FC = () => (
+    <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+);
+export const FireIcon: React.FC = () => (
+    <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5 2.986-7C14 5 15.014 7 15.014 9c0 3.5-2 5.5-2.986 6.5A8.006 8.006 0 0117.657 18.657z" /></svg>
+);
+
+// Diet Icons
+export const VeganIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M2 22a2 2 0 1 1 4 0c0-2.21 1.79-4 4-4s4 1.79 4 4a2 2 0 1 1 4 0c0-2.21 1.79-4 4-4V2z"/></svg>;
+export const VeggieIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M4 22c0-2 1-4 4-4s4 2 4 4H4zm14 0c0-2-1-4-4-4s-4 2-4 4h8zM12 2a4 4 0 0 0-4 4v4h8V6a4 4 0 0 0-4-4z"/></svg>;
+export const FishIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M6.5 12.5c.66-2.5 2.33-4.5 4.5-5.5 5.5-2.5 11 4.5 11 4.5s-5.5 7-11 4.5c-2.17-1-3.84-3-4.5-5.5z"/><path d="M18.5 10.5c.33.67.5 1.33.5 2s-.17 1.33-.5 2"/><path d="M2.5 12.5a2 2 0 1 1 4 0 2 2 0 0 1-4 0z"/></svg>;
+export const MeatIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M13.82 12.18c.9-2.13.54-4.6-1.09-6.22-1.64-1.61-4.09-2-6.23-.95.83 2.1 2.2 4.14 4.3 5.43 2.13 1.28 4.6.93 6.02-.26z"/><path d="M20.2 16.2c.9-2.13.54-4.6-1.09-6.22-1.64-1.61-4.09-2-6.23-.95.83 2.1 2.2 4.14 4.3 5.43 2.13 1.28 4.6.93 6.02-.26z"/><path d="m14 13-8.5 8.5"/><path d="M12.5 12.5s-1 1-2 2-2 2-4 4"/><path d="M16 16s-1 1-2 2-2 2-4 4"/></svg>;
+export const HeavyMeatIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-1.12-2.5-2.5-2.5S6 10.62 6 12a2.5 2.5 0 0 0 2.5 2.5z"/><path d="M15.5 14.5A2.5 2.5 0 0 0 18 12c0-1.38-1.12-2.5-2.5-2.5S13 10.62 13 12a2.5 2.5 0 0 0 2.5 2.5z"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/></svg>;
+
+// Fuel / Energy Icons
+export const PetrolIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14 11h1.5a2.5 2.5 0 0 0 0-5H14v5zM14 6V5a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v1"/><path d="M8 11V6H6.5a2.5 2.5 0 0 0 0 5H8"/><path d="M16 11.5a2.5 2.5 0 1 1-5 0V11"/><path d="M15 19H9a2 2 0 0 1-2-2V11h10v6a2 2 0 0 1-2 2z"/></svg>;
+export const DieselIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m14 7 4.5 4.5-4.5 4.5"/><path d="M4 11.5h14.5"/><path d="M4 19h9a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H4v14z"/></svg>;
+export const HybridIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15.5 14.5a2.5 2.5 0 0 0 0-5h-5a2.5 2.5 0 0 0 0 5h5z"/><path d="M12 12h.01"/><path d="M4.1 11.5A8.1 8.1 0 0 1 12 4a8.1 8.1 0 0 1 7.9 7.5"/><path d="M20 20a6 6 0 0 0-16 0"/></svg>;
+export const ElectricIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m13 2-2 10 3 3-5 7 1-10-3-3 6-7z"/></svg>;
+
+export const GridIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M2 12h20M12 2v20"/><path d="M18 18H6v-5h12v5zM18 6H6v5h12V6z"/></svg>;
+export const RenewableIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3v1"/><path d="m8.6 4.6-.7.7"/><path d="M4 9H3"/><path d="m4.6 15.4-.7.7"/><path d="M9 20v1"/><path d="m15.4 19.4.7.7"/><path d="M20 15h1"/><path d="m19.4 8.6.7.7"/><path d="M12 8a4 4 0 0 0-4 4h8a4 4 0 0 0-4-4z"/><path d="M12 16a6 6 0 0 0 6-6h-3a3 3 0 0 1-3 3v3z"/></svg>;
+export const SolarIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M4 4.1C2.9 5.8 2 8.3 2 11c0 2.8 1.2 5.3 3 7"/><path d="M12 15a6 6 0 0 0 6-6"/><path d="M12 9a6 6 0 0 0-6 6"/><path d="M20 18c1.1-1.7 1.8-3.8 1.8-5.8 0-2.8-1.1-5.3-2.8-7"/><path d="m21.8 12-.7-.1"/><path d="M12.2 2.2.9 2.1"/><path d="m4.1 4.1 1-1"/><path d="m18.9 4.1-1-1"/><path d="m19.9 19.9 1-1"/><path d="m3.1 19.9-1-1"/></svg>;
+
+export const GasIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M8 8a4 4 0 0 1 8 0c0 4-8 12-8 12s8-8 8-12"/><path d="M10 6a2 2 0 1 1 4 0c0 2-4 6-4 6s4-4 4-6"/><path d="M12 22v-2"/><path d="M12 14v-2"/></svg>;
+export const OilIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 5c-3 0-3 3-3 3s0 2 3 2c3 0 3-1 3-2s0-3-3-3z"/><path d="M12 14c-3 0-3 3-3 3s0 2 3 2c3 0 3-1 3-2s0-3-3-3z"/><path d="M12 2c-4 0-4 4-4 4s0 3 4 3c4 0 4-2 4-3s0-4-4-4z"/><path d="M10 22h4"/></svg>;
+export const HeatPumpIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M13 14.5a3 3 0 0 1-3-3v-5a3 3 0 0 1 3-3h0a3 3 0 0 1 3 3v5a3 3 0 0 1-3 3Z"/><path d="M15.5 11.5a2 2 0 0 0-2-2v4a2 2 0 0 0 2-2Z"/><path d="M10.5 11.5a2 2 0 0 1 2-2v4a2 2 0 0 1-2-2Z"/><path d="M18 12.5a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-1"/><path d="M6 10.5a2 2 0 0 1-2 2v3.5a2 2 0 0 1-2 2h-1"/><path d="m22 22-5-5"/><path d="m2 22 5-5"/></svg>;
+
+// Suggestion Icons
+export const ReduceIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M18 12H6"/></svg>;
+export const RecycleIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M19 12H5m14 0l-4 4m4-4l-4-4M5 12l4 4M5 12l4-4" /></svg>;
+export const BulbOutlineIcon: React.FC = () => <svg xmlns="http://www.w3.org/2000/svg" className="h-full w-full" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2"><path strokeLinecap="round" strokeLinejoin="round" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" /></svg>;
